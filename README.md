@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
-Me gusta armar herramientas que resuelven problemas reales: desde un teclado para escribir solo con el mouse hasta un lenguaje para aprender a programar.
+Programo herramientas realmente útiles para proyectos personales, y se trabajar en equipo.
 
 ## 🚀 Proyectos destacados
 
