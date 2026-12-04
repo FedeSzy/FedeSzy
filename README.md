@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Fede</h1>
+<h1 align="center">Hola, soy Fede 👋</h1>
 <p align="center">Estudiante de Informática en ORT Argentina · Buenos Aires</p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
-Programo herramientas realmente útiles para proyectos personales, y se trabajar en equipo.
+Me gusta armar herramientas que resuelven problemas reales: desde un teclado para escribir solo con el mouse hasta un lenguaje para aprender a programar.
 
 ## 🚀 Proyectos destacados
 
@@ -26,8 +26,11 @@ Programo herramientas realmente útiles para proyectos personales, y se trabajar
 ## 📊 Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=FedeSzy&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FedeSzy&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FedeSzy&theme=tokyonight" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FedeSzy&theme=tokyonight" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=FedeSzy&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
