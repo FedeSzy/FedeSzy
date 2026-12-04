@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Fede 👋</h1>
+<h1 align="center">Hola, soy Fede</h1>
 <p align="center">Estudiante de Informática en ORT Argentina · Buenos Aires</p>
 
 <p align="center">
